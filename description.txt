@@ -1,0 +1,13 @@
+# GateStack+: Adaptive Multimodal Fusion for Robust Spam Image Detection
+
+GateStack+ is a multimodal deep learning framework for detecting spam images by jointly analyzing visual and textual content. The model combines an **EfficientNet-B0** image encoder with a **DistilBERT** text encoder through an **adaptive gated fusion mechanism**, allowing the network to dynamically weight visual and textual signals based on their relevance to each sample. Predictions are further refined using a **three-stream linear late fusion ensemble** (image-only, text-only, and fused outputs) to improve robustness and generalization.
+
+This repository contains the full implementation used in my undergraduate thesis at **Rajshahi University of Engineering & Technology (RUET)**, including:
+- Unified `MultiHeadSpamModel` architecture with shared backbones and multi-head outputs
+- Training and evaluation pipeline with k-fold cross-validation
+- Adaptive gate analysis (α-distribution) and Grad-CAM interpretability tools
+- Robustness and computational efficiency evaluation scripts
+
+**Dataset:** A combined set of 3,280 images from the ISH benchmark and a custom synthetic dataset (spam/ham text overlaid on COCO backgrounds), designed to prevent OCR-presence shortcuts by embedding text in both classes.
+
+> This code is shared for academic reference alongside my thesis. Feedback and discussion are welcome.
